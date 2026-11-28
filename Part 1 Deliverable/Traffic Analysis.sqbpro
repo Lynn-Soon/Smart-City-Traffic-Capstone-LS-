@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="Traffic.db" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="1230"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="Traffic" custom_title="0" dock_id="1" table="4,7:mainTraffic"/><dock_state state="000000ff00000000fd00000001000000020000041b0000033ffc0100000001fb000000160064006f0063006b00420072006f007700730065003101000000000000041b0000015c00ffffff0000041b0000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings><table schema="main" name="Traffic" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="101"/><column index="2" value="54"/><column index="3" value="51"/><column index="4" value="59"/><column index="5" value="64"/><column index="6" value="101"/><column index="7" value="257"/><column index="8" value="156"/><column index="9" value="89"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name="Task 1">-- Check the data loaded
+SELECT
+	*
+From Traffic;
+
+-- total 9 column and 48204 rows</sql><sql name="Task 1.2">-- Compare the total yearly traffic volume for 2012 - 2017
+SELECT
+	strftime('%Y', date_time)As year,
+	sum(traffic_volume)As total_traffic,
+	round(avg(traffic_volume),2) As avg_hourly_traffic,
+	Count(*) As records
+FROM Traffic
+Where strftime('%Y', date_time)
+	BETWEEN '2012' AND '2017'
+
+GROUP by year
+ORDER by year;
+
+/* Observation: The data showed drastic increased from 2012 to 2013, declined in 2014, 2015, increased in 2016 to 2017. 
+However the records for 2012 only started from Oct2012 and has big variances, may not be completed to use for a fair comparison. 
+Average hourly traffic volume is more meanful for comparison, where it was observed that during this period, the hourly traffic remained 
+within 3169 to 3341 vehicles per hour.
+*/</sql><sql name="Task 1.2a">WITH yearly as (
+SELECT
+CAST(substr(date_time,1,4)As INTEGER) As year,
+sum(traffic_volume)As total_traffic_volume
+FROM Traffic
+WHERE CAST(substr(date_time, 1,4) As INTEGER)
+BETWEEN 2012 AND 2017
+Group by year),
+changes As(
+SELECT year,
+total_traffic_volume,
+lag(total_traffic_volume) OVER(ORDER by year)As previous_total 
+FROM yearly)
+select year,
+total_traffic_volume,
+total_traffic_volume - previous_total As absolute_change,
+round (100.0 * (total_traffic_volume - previous_total)/ previous_total,2)As percentage_change
+FROM changes
+ORDER by year;
+
+/* Observation: aligned with the earlier observation, total traffic volume increased drastically from 2012 to 2013 and 
+dropped year on year to 2015.
+It increased from 2016 through to 2017 however with the missing records, this observation may not be a fair and meanful comparision.
+  */</sql><sql name="Task 1.3">-- The temperature patterns for the years during New Year's Day and Labour Day.
+SELECT
+    CAST(strftime('%Y', date_time) AS INTEGER) AS year,
+    holiday,
+    COUNT(*) AS observations,
+    ROUND(AVG(temp), 2) AS average_temp_k,
+    ROUND(AVG(temp) - 273.15, 2) AS average_temp_c,
+    ROUND(AVG(traffic_volume), 2) AS average_traffic_volume,
+    SUM(traffic_volume) AS total_traffic_volume
+FROM traffic
+WHERE CAST(strftime('%Y', date_time) AS INTEGER)
+      IN (2015, 2016, 2017)
+  AND holiday IN ('Labor Day', 'New Years Day')
+GROUP BY year, holiday
+ORDER BY holiday, year;
+
+/* 2016 has the highest traffic volumes both average and total volume during both Labour Day and New Year's Day 
+and the coolest temperature among the 3 years. During Labour Day, there were higher traffice when the temperature was lower.
+As there was not data for 2015 New Year's Day. For the years 2016 and 2017, it was the highest both average and total volume for 2016.
+*/</sql><current_tab id="3"/></tab_sql></sqlb_project>

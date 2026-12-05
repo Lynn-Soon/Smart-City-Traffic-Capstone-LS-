@@ -1,0 +1,43 @@
+2026-11-30 17:35:15,766 | INFO | __main__ | Task 1 notebook started
+2026-11-30 17:35:23,308 | INFO | __main__ | Task 1 notebook started
+2026-11-30 17:35:23,628 | INFO | __main__ | Dataset loaded successfully: 40575 rows x 37 columns
+2026-11-30 17:35:23,734 | WARNING | __main__ | 40522 missing values found in holiday
+2026-11-30 17:35:23,804 | INFO | __main__ | No duplicate rows detected
+2026-11-30 17:35:23,859 | INFO | __main__ | Quartiles calculated: Q1=1248 Q2=3427 Q3=4952
+2026-11-30 17:35:23,883 | INFO | __main__ | Congestion categories created
+2026-11-30 17:35:23,968 | INFO | __main__ | Proxy accident-risk label created
+2026-11-30 17:35:24,047 | INFO | __main__ | Prepared 21 input features
+2026-11-30 17:35:24,192 | INFO | __main__ | Training Logistic Regression
+2026-11-30 17:35:24,539 | INFO | __main__ | Logistic Regression training completed
+2026-11-30 17:35:24,577 | INFO | __main__ | Training Random Forest
+2026-11-30 17:35:27,235 | INFO | __main__ | Random Forest training completed
+2026-11-30 17:35:27,339 | INFO | __main__ | Training Linear Regression
+2026-11-30 17:35:27,423 | INFO | __main__ | Linear Regression saved and evaluated
+2026-11-30 17:35:27,427 | INFO | __main__ | Training Random Forest Regressor
+2026-11-30 17:35:56,376 | INFO | __main__ | Random Forest Regressor saved and evaluated
+2026-11-30 18:58:26,439 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-11-30 18:58:26,449 | WARNING | Comm | No such comm: 904b19ed-b803-4412-b9ac-0f1f88ea98cc
+2026-11-30 19:26:13,984 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-11-30 19:26:13,993 | WARNING | Comm | No such comm: d404c02b-a3f0-4961-98dc-ae0b61d6e46b
+2026-11-30 19:26:17,025 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-11-30 19:26:17,030 | WARNING | Comm | No such comm: 58c3434c-1969-4a61-9556-3dae38a22685
+2026-11-30 20:00:13,084 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-11-30 20:00:13,091 | WARNING | Comm | No such comm: b154dec3-8d5e-4f65-990e-ef1d5113de1d
+2026-11-30 20:00:13,193 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-11-30 20:00:13,200 | WARNING | Comm | No such comm: 20f14543-6066-450c-8b5a-9c9c62c88b77
+2026-11-30 20:53:35,286 | INFO | __main__ | Task 1 notebook started
+2026-11-30 20:53:35,606 | INFO | __main__ | Dataset loaded successfully: 40575 rows x 37 columns
+2026-11-30 20:53:35,680 | WARNING | __main__ | 40522 missing values found in holiday
+2026-11-30 20:53:35,744 | INFO | __main__ | No duplicate rows detected
+2026-11-30 20:53:35,765 | INFO | __main__ | Quartiles calculated: Q1=1248 Q2=3427 Q3=4952
+2026-11-30 20:53:35,784 | INFO | __main__ | Congestion categories created
+2026-11-30 20:53:35,818 | INFO | __main__ | Proxy accident-risk label created
+2026-11-30 20:53:35,921 | INFO | __main__ | Prepared 21 input features
+2026-11-30 20:53:36,114 | INFO | __main__ | Training Logistic Regression
+2026-11-30 20:53:36,376 | INFO | __main__ | Logistic Regression training completed
+2026-11-30 20:53:36,458 | INFO | __main__ | Training Random Forest
+2026-11-30 20:53:39,708 | INFO | __main__ | Random Forest training completed
+2026-11-30 20:53:39,896 | INFO | __main__ | Training Linear Regression
+2026-11-30 20:53:40,008 | INFO | __main__ | Linear Regression saved and evaluated
+2026-11-30 20:53:40,021 | INFO | __main__ | Training Random Forest Regressor
+2026-11-30 20:54:06,405 | INFO | __main__ | Random Forest Regressor saved and evaluated

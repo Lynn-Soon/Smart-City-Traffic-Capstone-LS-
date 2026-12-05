@@ -1,0 +1,21 @@
+2026-11-30 19:33:38,097 | INFO | __main__ | Task 2 notebook started
+2026-11-30 19:33:42,423 | INFO | __main__ | Dataset loaded successfully: 40575 rows x 37 columns
+2026-11-30 19:33:42,520 | INFO | __main__ | No duplicate rows detected
+2026-11-30 19:33:51,600 | WARNING | __main__ | Corrected is_holiday field based on holiday column
+2026-11-30 19:33:51,607 | INFO | __main__ | Using 8 clustering features
+2026-11-30 19:34:02,941 | INFO | __main__ | Feature scaling completed
+2026-11-30 19:34:05,722 | INFO | __main__ | K-Means model saved
+2026-11-30 19:34:26,848 | INFO | __main__ | Cluster summary saved
+2026-11-30 20:00:13,043 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-11-30 20:00:13,048 | WARNING | Comm | No such comm: a2b9a108-ae96-44ba-8608-88b03750203f
+2026-11-30 21:02:13,576 | INFO | __main__ | Task 2 notebook started
+2026-11-30 21:02:13,864 | INFO | __main__ | Dataset loaded successfully: 40575 rows x 37 columns
+2026-11-30 21:02:13,929 | INFO | __main__ | No duplicate rows detected
+2026-11-30 21:02:13,976 | WARNING | __main__ | Corrected is_holiday field based on holiday column
+2026-11-30 21:02:13,978 | INFO | __main__ | Using 8 clustering features
+2026-11-30 21:02:14,048 | INFO | __main__ | Feature scaling completed
+2026-11-30 21:02:14,309 | INFO | __main__ | K-Means model saved
+2026-11-30 21:02:14,342 | INFO | __main__ | Cluster summary saved
+2026-11-30 21:02:14,415 | INFO | __main__ | Association-rule categories generated
+2026-11-30 21:02:15,010 | INFO | __main__ | Association rules saved
+2026-11-30 21:02:15,040 | INFO | __main__ | Task 2 completed successfully

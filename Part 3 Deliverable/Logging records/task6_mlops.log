@@ -1,0 +1,5 @@
+2026-12-05 16:00:43,566 | INFO | __main__ | Task 6 notebook started
+2026-12-05 16:00:47,752 | INFO | __main__ | Model version table created
+2026-12-05 16:01:27,352 | INFO | __main__ | MLflow tracking summary loaded
+2026-12-05 16:02:19,560 | INFO | __main__ | Selected model version: v3
+2026-12-05 16:15:04,318 | INFO | __main__ | Neural network model loaded

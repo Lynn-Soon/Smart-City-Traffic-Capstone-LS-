@@ -1,0 +1,8 @@
+2026-12-02 21:37:02,622 | INFO | __main__ | Task 5 notebook started
+2026-12-02 21:37:02,939 | INFO | __main__ | Dataset loaded: 40575 rows x 37 columns
+2026-12-02 21:37:02,992 | WARNING | __main__ | Corrected holiday indicator
+2026-12-02 21:37:03,020 | INFO | __main__ | Recommendation features created
+2026-12-02 21:37:03,166 | INFO | __main__ | Top travel windows generated
+2026-12-02 21:37:03,201 | INFO | __main__ | Recommendation table saved
+2026-12-02 22:32:58,271 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-12-02 22:32:58,275 | WARNING | Comm | No such comm: edde89fd-0fe2-4f2b-8b8c-0ff8f5a488f8

@@ -23,9 +23,10 @@ AI, ML and Data Science Capstone Project
     deployment/
     recommendation_system/
     monitoring/
-    responsible_ai_report.pdf
+    
 
   final_capstone_report.pdf
+  responsible_ai_report.pdf
 
 
   
